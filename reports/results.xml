@@ -1,0 +1,54 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="16.912727000000014">
+<testsuite name="db\customer-registration-db.spec.ts" timestamp="2026-12-01T06:18:47.085Z" hostname="chromium" tests="1" failures="1" skipped="0" time="11.441" errors="0">
+<testcase name="Register customer and verify Admin and DB records @master @regression @end-to-end @web @db" classname="db\customer-registration-db.spec.ts" time="11.441">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(page).toHaveURL(expected) failed" type="expect.toHaveURL">
+<![CDATA[  [chromium] › db\customer-registration-db.spec.ts:26:1 › Register customer and verify Admin and DB records @master @regression @end-to-end @web @db › 2) Verify the customer in the Admin Portal 
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /route=common\/dashboard/
+    Received string:  "https://awesomeqa.com/ui/admin/index.php?route=common/login"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        13 × locator resolved to <html dir="ltr" lang="en">…</html>
+           - unexpected value "https://awesomeqa.com/ui/admin/index.php?route=common/login"
+
+
+       at ..\pages\AdminCustomersPage.ts:28
+
+      26 |         await this.passwordField.fill(password);
+      27 |         await this.loginButton.click();
+    > 28 |         await expect(this.page).toHaveURL(/route=common\/dashboard/);
+         |                                 ^
+      29 |     }
+      30 |
+      31 |     async openCustomerList(): Promise<void> {
+        at AdminCustomersPage.login (C:\Users\ADMIN\Documents\Playwright_Opencart_AI\pages\AdminCustomersPage.ts:28:33)
+        at C:\Users\ADMIN\Documents\Playwright_Opencart_AI\tests\db\customer-registration-db.spec.ts:56:9
+        at C:\Users\ADMIN\Documents\Playwright_Opencart_AI\tests\db\customer-registration-db.spec.ts:55:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

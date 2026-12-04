@@ -1,6 +1,98 @@
-<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="16.912727000000014">
-<testsuite name="db\customer-registration-db.spec.ts" timestamp="2026-12-01T06:18:47.085Z" hostname="chromium" tests="1" failures="1" skipped="0" time="11.441" errors="0">
-<testcase name="Register customer and verify Admin and DB records @master @regression @end-to-end @web @db" classname="db\customer-registration-db.spec.ts" time="11.441">
+<testsuites id="" name="" tests="38" failures="1" skipped="0" errors="0" time="143.992372">
+<testsuite name="api\auth_api.spec.ts" timestamp="2026-12-04T05:00:15.854Z" hostname="chromium" tests="2" failures="0" skipped="0" time="12.607" errors="0">
+<testcase name="FakeStore Authentication API Tests › POST - Login with valid credentials @master @sanity @api" classname="api\auth_api.spec.ts" time="6.285">
+</testcase>
+<testcase name="FakeStore Authentication API Tests › POST - Login with invalid credentials @master @regression @api" classname="api\auth_api.spec.ts" time="6.322">
+</testcase>
+</testsuite>
+<testsuite name="api\carts_api.spec.ts" timestamp="2026-12-04T05:00:15.854Z" hostname="chromium" tests="12" failures="0" skipped="0" time="68.259" errors="0">
+<testcase name="FakeStore Carts API Tests › GET - All Carts @master @sanity @api" classname="api\carts_api.spec.ts" time="5.577">
+</testcase>
+<testcase name="FakeStore Carts API Tests › GET - Cart by ID @master @sanity @api" classname="api\carts_api.spec.ts" time="6.351">
+</testcase>
+<testcase name="FakeStore Carts API Tests › GET - Carts within date range @master @sanity @api" classname="api\carts_api.spec.ts" time="5.562">
+</testcase>
+<testcase name="FakeStore Carts API Tests › GET - Carts by user ID @master @sanity @api" classname="api\carts_api.spec.ts" time="5.532">
+</testcase>
+<testcase name="FakeStore Carts API Tests › GET - Carts with limit @master @sanity @api" classname="api\carts_api.spec.ts" time="5.562">
+</testcase>
+<testcase name="FakeStore Carts API Tests › GET - Carts sorted ascending @master @regression @api" classname="api\carts_api.spec.ts" time="5.506">
+</testcase>
+<testcase name="FakeStore Carts API Tests › GET - Carts sorted descending @master @regression @api" classname="api\carts_api.spec.ts" time="5.515">
+</testcase>
+<testcase name="FakeStore Carts API Tests › POST - Create Cart @master @regression @api" classname="api\carts_api.spec.ts" time="5.492">
+</testcase>
+<testcase name="FakeStore Carts API Tests › PUT - Update Cart @master @regression @api" classname="api\carts_api.spec.ts" time="5.852">
+</testcase>
+<testcase name="FakeStore Carts API Tests › DELETE - Cart by ID @master @regression @api" classname="api\carts_api.spec.ts" time="5.54">
+</testcase>
+<testcase name="FakeStore Carts API Tests › GET - Cart response schema @master @regression @api" classname="api\carts_api.spec.ts" time="5.625">
+</testcase>
+<testcase name="FakeStore Carts API Tests › Cart CRUD Workflow › POST → PUT → DELETE - Cart workflow @master @regression @api" classname="api\carts_api.spec.ts" time="6.145">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+</testsuite>
+<testsuite name="api\products_api.spec.ts" timestamp="2026-12-04T05:00:15.854Z" hostname="chromium" tests="12" failures="0" skipped="0" time="66.805" errors="0">
+<testcase name="FakeStore Products API Tests › GET - All Products @master @sanity @api" classname="api\products_api.spec.ts" time="5.524">
+</testcase>
+<testcase name="FakeStore Products API Tests › GET - Product by ID @master @sanity @api" classname="api\products_api.spec.ts" time="5.451">
+</testcase>
+<testcase name="FakeStore Products API Tests › GET - Products with limit @master @sanity @api" classname="api\products_api.spec.ts" time="5.745">
+</testcase>
+<testcase name="FakeStore Products API Tests › GET - Products sorted ascending @master @regression @api" classname="api\products_api.spec.ts" time="5.426">
+</testcase>
+<testcase name="FakeStore Products API Tests › GET - Products sorted descending @master @regression @api" classname="api\products_api.spec.ts" time="5.454">
+</testcase>
+<testcase name="FakeStore Products API Tests › GET - All Product Categories @master @sanity @api" classname="api\products_api.spec.ts" time="5.422">
+</testcase>
+<testcase name="FakeStore Products API Tests › GET - Products by Category @master @sanity @api" classname="api\products_api.spec.ts" time="5.424">
+</testcase>
+<testcase name="FakeStore Products API Tests › POST - Create Product @master @regression @api" classname="api\products_api.spec.ts" time="5.473">
+</testcase>
+<testcase name="FakeStore Products API Tests › PUT - Update Product @master @regression @api" classname="api\products_api.spec.ts" time="6.091">
+</testcase>
+<testcase name="FakeStore Products API Tests › DELETE - Product by ID @master @regression @api" classname="api\products_api.spec.ts" time="5.415">
+</testcase>
+<testcase name="FakeStore Products API Tests › GET - Product response schema @master @regression @api" classname="api\products_api.spec.ts" time="5.455">
+</testcase>
+<testcase name="FakeStore Products API Tests › Product CRUD Workflow › POST → PUT → DELETE - Product workflow @master @regression @api" classname="api\products_api.spec.ts" time="5.925">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+</testsuite>
+<testsuite name="api\users_api.spec.ts" timestamp="2026-12-04T05:00:15.854Z" hostname="chromium" tests="10" failures="0" skipped="0" time="57.102" errors="0">
+<testcase name="FakeStore Users API Tests › GET - All Users @master @sanity @api" classname="api\users_api.spec.ts" time="5.506">
+</testcase>
+<testcase name="FakeStore Users API Tests › GET - User by ID @master @sanity @api" classname="api\users_api.spec.ts" time="5.546">
+</testcase>
+<testcase name="FakeStore Users API Tests › GET - Users with limit @master @sanity @api" classname="api\users_api.spec.ts" time="5.514">
+</testcase>
+<testcase name="FakeStore Users API Tests › GET - Users sorted ascending @master @regression @api" classname="api\users_api.spec.ts" time="5.621">
+</testcase>
+<testcase name="FakeStore Users API Tests › GET - Users sorted descending @master @regression @api" classname="api\users_api.spec.ts" time="5.526">
+</testcase>
+<testcase name="FakeStore Users API Tests › POST - Create User @master @regression @api" classname="api\users_api.spec.ts" time="6.575">
+</testcase>
+<testcase name="FakeStore Users API Tests › PUT - Update User @master @regression @api" classname="api\users_api.spec.ts" time="5.434">
+</testcase>
+<testcase name="FakeStore Users API Tests › DELETE - User by ID @master @regression @api" classname="api\users_api.spec.ts" time="5.533">
+</testcase>
+<testcase name="FakeStore Users API Tests › GET - User response schema @master @regression @api" classname="api\users_api.spec.ts" time="5.539">
+</testcase>
+<testcase name="FakeStore Users API Tests › User CRUD Workflow › POST → PUT → DELETE - User workflow @master @regression @api" classname="api\users_api.spec.ts" time="6.308">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+</testsuite>
+<testsuite name="db\customer-registration-db.spec.ts" timestamp="2026-12-04T05:00:15.854Z" hostname="chromium" tests="1" failures="1" skipped="0" time="24.716" errors="0">
+<testcase name="Register customer and verify Admin and DB records @master @regression @end-to-end @web @db" classname="db\customer-registration-db.spec.ts" time="24.716">
 <system-out>
 <![CDATA[
 [[ATTACHMENT|..\test-results\db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium\test-failed-1.png]]
@@ -21,7 +113,7 @@
 
     Call log:
       - Expect "toHaveURL" with timeout 5000ms
-        13 × locator resolved to <html dir="ltr" lang="en">…</html>
+        12 × locator resolved to <html dir="ltr" lang="en">…</html>
            - unexpected value "https://awesomeqa.com/ui/admin/index.php?route=common/login"
 
 
@@ -49,6 +141,14 @@
     Error Context: ..\test-results\db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium\error-context.md
 ]]>
 </failure>
+</testcase>
+</testsuite>
+<testsuite name="web\shoppingJourney.spec.ts" timestamp="2026-12-04T05:00:15.854Z" hostname="chromium" tests="1" failures="0" skipped="0" time="23.375" errors="0">
+<testcase name="Complete customer shopping journey @master @sanity @regression @end-to-end @web" classname="web\shoppingJourney.spec.ts" time="23.375">
+<system-out>
+<![CDATA[✅ Complete customer shopping journey passed.
+]]>
+</system-out>
 </testcase>
 </testsuite>
 </testsuites>

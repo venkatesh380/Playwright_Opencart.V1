@@ -8,6 +8,7 @@ export class LoginPage {
     private readonly passwordField: Locator;
     private readonly loginButton: Locator;
     private readonly loginHeading: Locator;
+    private readonly invalidCredentialsWarning: Locator;
 
     constructor(page: Page) {
         this.page = page;
@@ -17,6 +18,10 @@ export class LoginPage {
         this.passwordField = page.getByRole('textbox', { name: 'Password', exact: true });
         this.loginButton = page.getByRole('button', { name: 'Login', exact: true });
         this.loginHeading = page.getByRole('heading', { name: 'Returning Customer', exact: true });
+        this.invalidCredentialsWarning = page.getByText(
+            'Warning: No match for E-Mail Address and/or Password.',
+            { exact: true }
+        );
     }
 
     /**
@@ -33,11 +38,26 @@ export class LoginPage {
      * @param password - Customer password
      */
     async login(email: string, password: string): Promise<void> {
+        await this.submitLogin(email, password);
+        await this.page.waitForURL(/route=account\/account/);
+    }
+
+    /**
+     * Submits login credentials without waiting for successful authentication.
+     * @param email - Customer email address
+     * @param password - Customer password
+     */
+    async submitLogin(email: string, password: string): Promise<void> {
         await this.emailField.fill(email);
         await this.passwordField.fill(password);
-        await Promise.all([
-            this.page.waitForURL(/route=account\/account/),
-            this.loginButton.click()
-        ]);
+        await this.loginButton.click();
+    }
+
+    /**
+     * Verifies the invalid-credentials warning is displayed.
+     * @returns Promise<boolean> - true if the warning is displayed
+     */
+    async isInvalidCredentialsWarningVisible(): Promise<boolean> {
+        return this.invalidCredentialsWarning.isVisible();
     }
 }

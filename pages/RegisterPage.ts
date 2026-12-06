@@ -12,6 +12,7 @@ export class RegisterPage {
     private readonly passwordConfirmField: Locator;
     private readonly privacyPolicyCheckbox: Locator;
     private readonly continueButton: Locator;
+    private readonly accountContinueLink: Locator;
     private readonly registrationHeading: Locator;
     private readonly accountCreatedHeading: Locator;
 
@@ -27,6 +28,7 @@ export class RegisterPage {
         this.passwordConfirmField = page.getByPlaceholder('Password Confirm');
         this.privacyPolicyCheckbox = page.getByRole('checkbox');
         this.continueButton = page.getByRole('button', { name: 'Continue', exact: true });
+        this.accountContinueLink = page.getByRole('link', { name: 'Continue', exact: true });
         this.registrationHeading = page.getByRole('heading', { name: 'Register Account', exact: true });
         this.accountCreatedHeading = page.getByRole('heading', {
             name: 'Your Account Has Been Created!',
@@ -70,5 +72,12 @@ export class RegisterPage {
      */
     async isAccountCreatedPageExists(): Promise<boolean> {
         return this.accountCreatedHeading.isVisible();
+    }
+
+    /**
+     * Continues from the account-created confirmation to the account dashboard.
+     */
+    async continueToAccount(): Promise<void> {
+        await this.accountContinueLink.click();
     }
 }

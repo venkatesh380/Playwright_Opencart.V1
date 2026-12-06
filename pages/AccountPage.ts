@@ -7,6 +7,7 @@ export class AccountPage {
     private readonly topNavigation: Locator;
     private readonly myAccountLink: Locator;
     private readonly logoutLink: Locator;
+    private readonly continueLink: Locator;
     private readonly accountHeading: Locator;
     private readonly logoutHeading: Locator;
 
@@ -17,6 +18,7 @@ export class AccountPage {
         this.topNavigation = page.getByRole('navigation').first();
         this.myAccountLink = this.topNavigation.getByRole('link', { name: /My Account/ });
         this.logoutLink = this.topNavigation.getByRole('link', { name: 'Logout', exact: true });
+        this.continueLink = page.getByRole('link', { name: 'Continue', exact: true });
         this.accountHeading = page.getByRole('heading', { level: 2, name: 'My Account', exact: true });
         this.logoutHeading = page.getByRole('heading', { name: 'Account Logout', exact: true });
     }
@@ -43,5 +45,12 @@ export class AccountPage {
      */
     async isLogoutConfirmationPageExists(): Promise<boolean> {
         return this.logoutHeading.isVisible();
+    }
+
+    /**
+     * Continues from the logout confirmation to the storefront.
+     */
+    async continueAfterLogout(): Promise<void> {
+        await this.continueLink.click();
     }
 }

@@ -1,8 +1,8 @@
 [
   {
     "testName": "Valid login",
-    "email": "pavanol@xyz.com",
-    "password": "test@123",
+    "email": "$APP_EMAIL",
+    "password": "$APP_PASSWORD",
     "expected": "success"
   },
   {

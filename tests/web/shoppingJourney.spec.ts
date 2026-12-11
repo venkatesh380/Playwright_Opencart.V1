@@ -1,7 +1,7 @@
 /**
  * Test Case: Complete customer shopping journey
  *
- * Tags: @master @sanity @regression @end-to-end @web
+ * Tags: @master @sanity @regression @e2e @web
  *
  * Steps:
  * 1) Register a unique customer and verify account creation
@@ -22,7 +22,7 @@ test.beforeEach(async ({ page }) => {
     page.on('pageerror', error => pageErrors.push(error.message));
 });
 
-test('Complete customer shopping journey @master @sanity @regression @end-to-end @web', async ({
+test('Complete customer shopping journey @master @sanity @regression @e2e @web', async ({
     page,
     homePage,
     registerPage,

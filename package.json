@@ -22,7 +22,7 @@
     "mysql2": "^3.23.3",
     "xlsx": "^0.18.5"
   },
-  "scripts": {
+  
     "test:api": "playwright test --grep @api",
     "test:web": "playwright test --grep @web",
     "test:master": "playwright test --grep @master",
@@ -32,5 +32,4 @@
     "test:datadriven": "playwright test --grep @datadriven",
     "test:master:headed": "playwright test --grep @sanity --headed",
     "test:sanity:debug": "playwright test --grep @sanity --debug"
-}
 }

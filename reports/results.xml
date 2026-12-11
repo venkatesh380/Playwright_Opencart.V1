@@ -1,154 +1,855 @@
-<testsuites id="" name="" tests="38" failures="1" skipped="0" errors="0" time="143.992372">
-<testsuite name="api\auth_api.spec.ts" timestamp="2026-12-04T05:00:15.854Z" hostname="chromium" tests="2" failures="0" skipped="0" time="12.607" errors="0">
-<testcase name="FakeStore Authentication API Tests › POST - Login with valid credentials @master @sanity @api" classname="api\auth_api.spec.ts" time="6.285">
-</testcase>
-<testcase name="FakeStore Authentication API Tests › POST - Login with invalid credentials @master @regression @api" classname="api\auth_api.spec.ts" time="6.322">
-</testcase>
-</testsuite>
-<testsuite name="api\carts_api.spec.ts" timestamp="2026-12-04T05:00:15.854Z" hostname="chromium" tests="12" failures="0" skipped="0" time="68.259" errors="0">
-<testcase name="FakeStore Carts API Tests › GET - All Carts @master @sanity @api" classname="api\carts_api.spec.ts" time="5.577">
-</testcase>
-<testcase name="FakeStore Carts API Tests › GET - Cart by ID @master @sanity @api" classname="api\carts_api.spec.ts" time="6.351">
-</testcase>
-<testcase name="FakeStore Carts API Tests › GET - Carts within date range @master @sanity @api" classname="api\carts_api.spec.ts" time="5.562">
-</testcase>
-<testcase name="FakeStore Carts API Tests › GET - Carts by user ID @master @sanity @api" classname="api\carts_api.spec.ts" time="5.532">
-</testcase>
-<testcase name="FakeStore Carts API Tests › GET - Carts with limit @master @sanity @api" classname="api\carts_api.spec.ts" time="5.562">
-</testcase>
-<testcase name="FakeStore Carts API Tests › GET - Carts sorted ascending @master @regression @api" classname="api\carts_api.spec.ts" time="5.506">
-</testcase>
-<testcase name="FakeStore Carts API Tests › GET - Carts sorted descending @master @regression @api" classname="api\carts_api.spec.ts" time="5.515">
-</testcase>
-<testcase name="FakeStore Carts API Tests › POST - Create Cart @master @regression @api" classname="api\carts_api.spec.ts" time="5.492">
-</testcase>
-<testcase name="FakeStore Carts API Tests › PUT - Update Cart @master @regression @api" classname="api\carts_api.spec.ts" time="5.852">
-</testcase>
-<testcase name="FakeStore Carts API Tests › DELETE - Cart by ID @master @regression @api" classname="api\carts_api.spec.ts" time="5.54">
-</testcase>
-<testcase name="FakeStore Carts API Tests › GET - Cart response schema @master @regression @api" classname="api\carts_api.spec.ts" time="5.625">
-</testcase>
-<testcase name="FakeStore Carts API Tests › Cart CRUD Workflow › POST → PUT → DELETE - Cart workflow @master @regression @api" classname="api\carts_api.spec.ts" time="6.145">
-<properties>
-<property name="serial" value="">
-</property>
-</properties>
-</testcase>
-</testsuite>
-<testsuite name="api\products_api.spec.ts" timestamp="2026-12-04T05:00:15.854Z" hostname="chromium" tests="12" failures="0" skipped="0" time="66.805" errors="0">
-<testcase name="FakeStore Products API Tests › GET - All Products @master @sanity @api" classname="api\products_api.spec.ts" time="5.524">
-</testcase>
-<testcase name="FakeStore Products API Tests › GET - Product by ID @master @sanity @api" classname="api\products_api.spec.ts" time="5.451">
-</testcase>
-<testcase name="FakeStore Products API Tests › GET - Products with limit @master @sanity @api" classname="api\products_api.spec.ts" time="5.745">
-</testcase>
-<testcase name="FakeStore Products API Tests › GET - Products sorted ascending @master @regression @api" classname="api\products_api.spec.ts" time="5.426">
-</testcase>
-<testcase name="FakeStore Products API Tests › GET - Products sorted descending @master @regression @api" classname="api\products_api.spec.ts" time="5.454">
-</testcase>
-<testcase name="FakeStore Products API Tests › GET - All Product Categories @master @sanity @api" classname="api\products_api.spec.ts" time="5.422">
-</testcase>
-<testcase name="FakeStore Products API Tests › GET - Products by Category @master @sanity @api" classname="api\products_api.spec.ts" time="5.424">
-</testcase>
-<testcase name="FakeStore Products API Tests › POST - Create Product @master @regression @api" classname="api\products_api.spec.ts" time="5.473">
-</testcase>
-<testcase name="FakeStore Products API Tests › PUT - Update Product @master @regression @api" classname="api\products_api.spec.ts" time="6.091">
-</testcase>
-<testcase name="FakeStore Products API Tests › DELETE - Product by ID @master @regression @api" classname="api\products_api.spec.ts" time="5.415">
-</testcase>
-<testcase name="FakeStore Products API Tests › GET - Product response schema @master @regression @api" classname="api\products_api.spec.ts" time="5.455">
-</testcase>
-<testcase name="FakeStore Products API Tests › Product CRUD Workflow › POST → PUT → DELETE - Product workflow @master @regression @api" classname="api\products_api.spec.ts" time="5.925">
-<properties>
-<property name="serial" value="">
-</property>
-</properties>
-</testcase>
-</testsuite>
-<testsuite name="api\users_api.spec.ts" timestamp="2026-12-04T05:00:15.854Z" hostname="chromium" tests="10" failures="0" skipped="0" time="57.102" errors="0">
-<testcase name="FakeStore Users API Tests › GET - All Users @master @sanity @api" classname="api\users_api.spec.ts" time="5.506">
-</testcase>
-<testcase name="FakeStore Users API Tests › GET - User by ID @master @sanity @api" classname="api\users_api.spec.ts" time="5.546">
-</testcase>
-<testcase name="FakeStore Users API Tests › GET - Users with limit @master @sanity @api" classname="api\users_api.spec.ts" time="5.514">
-</testcase>
-<testcase name="FakeStore Users API Tests › GET - Users sorted ascending @master @regression @api" classname="api\users_api.spec.ts" time="5.621">
-</testcase>
-<testcase name="FakeStore Users API Tests › GET - Users sorted descending @master @regression @api" classname="api\users_api.spec.ts" time="5.526">
-</testcase>
-<testcase name="FakeStore Users API Tests › POST - Create User @master @regression @api" classname="api\users_api.spec.ts" time="6.575">
-</testcase>
-<testcase name="FakeStore Users API Tests › PUT - Update User @master @regression @api" classname="api\users_api.spec.ts" time="5.434">
-</testcase>
-<testcase name="FakeStore Users API Tests › DELETE - User by ID @master @regression @api" classname="api\users_api.spec.ts" time="5.533">
-</testcase>
-<testcase name="FakeStore Users API Tests › GET - User response schema @master @regression @api" classname="api\users_api.spec.ts" time="5.539">
-</testcase>
-<testcase name="FakeStore Users API Tests › User CRUD Workflow › POST → PUT → DELETE - User workflow @master @regression @api" classname="api\users_api.spec.ts" time="6.308">
-<properties>
-<property name="serial" value="">
-</property>
-</properties>
-</testcase>
-</testsuite>
-<testsuite name="db\customer-registration-db.spec.ts" timestamp="2026-12-04T05:00:15.854Z" hostname="chromium" tests="1" failures="1" skipped="0" time="24.716" errors="0">
-<testcase name="Register customer and verify Admin and DB records @master @regression @end-to-end @web @db" classname="db\customer-registration-db.spec.ts" time="24.716">
+<testsuites id="" name="" tests="13" failures="0" skipped="0" errors="13" time="81.03308100000001">
+<testsuite name="db/customer-registration-db.spec.ts" timestamp="2026-12-09T12:38:25.837Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.035" errors="1">
+<testcase name="Register customer and verify Admin and DB records @master @regression @end-to-end @web @db" classname="db/customer-registration-db.spec.ts" time="0.035">
 <system-out>
 <![CDATA[
-[[ATTACHMENT|..\test-results\db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium\test-failed-1.png]]
+[[ATTACHMENT|../test-results/db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium/error-context.md]]
 
-[[ATTACHMENT|..\test-results\db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium\video.webm]]
+[[ATTACHMENT|../test-results/db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium-retry1/error-context.md]]
 
-[[ATTACHMENT|..\test-results\db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium\error-context.md]]
+[[ATTACHMENT|../test-results/db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium-retry1/trace.zip]]
+
+[[ATTACHMENT|../test-results/db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium-retry2/error-context.md]]
 ]]>
 </system-out>
-<failure message="expect(page).toHaveURL(expected) failed" type="expect.toHaveURL">
-<![CDATA[  [chromium] › db\customer-registration-db.spec.ts:26:1 › Register customer and verify Admin and DB records @master @regression @end-to-end @web @db › 2) Verify the customer in the Admin Portal 
+<error message="browserType.launch: Executable doesn&apos;t exist at /ms-playwright/chromium-1255/chrome-linux64/chrome" type="Error">
+<![CDATA[  [chromium] › db/customer-registration-db.spec.ts:26:1 › Register customer and verify Admin and DB records @master @regression @end-to-end @web @db 
 
-    Error: expect(page).toHaveURL(expected) failed
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
 
-    Expected pattern: /route=common\/dashboard/
-    Received string:  "https://awesomeqa.com/ui/admin/index.php?route=common/login"
-    Timeout: 5000ms
+    Error Context: ../test-results/db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium/error-context.md
 
-    Call log:
-      - Expect "toHaveURL" with timeout 5000ms
-        12 × locator resolved to <html dir="ltr" lang="en">…</html>
-           - unexpected value "https://awesomeqa.com/ui/admin/index.php?route=common/login"
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
 
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
 
-       at ..\pages\AdminCustomersPage.ts:28
+    Error Context: ../test-results/db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium-retry1/error-context.md
 
-      26 |         await this.passwordField.fill(password);
-      27 |         await this.loginButton.click();
-    > 28 |         await expect(this.page).toHaveURL(/route=common\/dashboard/);
-         |                                 ^
-      29 |     }
-      30 |
-      31 |     async openCustomerList(): Promise<void> {
-        at AdminCustomersPage.login (C:\Users\ADMIN\Documents\Playwright_Opencart_AI\pages\AdminCustomersPage.ts:28:33)
-        at C:\Users\ADMIN\Documents\Playwright_Opencart_AI\tests\db\customer-registration-db.spec.ts:56:9
-        at C:\Users\ADMIN\Documents\Playwright_Opencart_AI\tests\db\customer-registration-db.spec.ts:55:5
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium-retry1/trace.zip
+    Usage:
 
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium\test-failed-1.png
+        npx playwright show-trace ../test-results/db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium-retry1/trace.zip
+
     ────────────────────────────────────────────────────────────────────────────────────────────────
 
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
 
-    Error Context: ..\test-results\db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium\error-context.md
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/db-customer-registration-d-bb403-egression-end-to-end-web-db-chromium-retry2/error-context.md
 ]]>
-</failure>
+</error>
 </testcase>
 </testsuite>
-<testsuite name="web\shoppingJourney.spec.ts" timestamp="2026-12-04T05:00:15.854Z" hostname="chromium" tests="1" failures="0" skipped="0" time="23.375" errors="0">
-<testcase name="Complete customer shopping journey @master @sanity @regression @end-to-end @web" classname="web\shoppingJourney.spec.ts" time="23.375">
+<testsuite name="web/customer-flows.spec.ts" timestamp="2026-12-09T12:38:25.837Z" hostname="chromium" tests="6" failures="0" skipped="0" time="0.153" errors="6">
+<testcase name="Customer registration @master @sanity @regression @web" classname="web/customer-flows.spec.ts" time="0.022">
 <system-out>
-<![CDATA[✅ Complete customer shopping journey passed.
+<![CDATA[
+[[ATTACHMENT|../test-results/web-customer-flows-Custome-9cff6-aster-sanity-regression-web-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Custome-9cff6-aster-sanity-regression-web-chromium-retry1/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Custome-9cff6-aster-sanity-regression-web-chromium-retry1/trace.zip]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Custome-9cff6-aster-sanity-regression-web-chromium-retry2/error-context.md]]
 ]]>
 </system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /ms-playwright/chromium-1255/chrome-linux64/chrome" type="Error">
+<![CDATA[  [chromium] › web/customer-flows.spec.ts:11:1 › Customer registration @master @sanity @regression @web 
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Custome-9cff6-aster-sanity-regression-web-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Custome-9cff6-aster-sanity-regression-web-chromium-retry1/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/web-customer-flows-Custome-9cff6-aster-sanity-regression-web-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/web-customer-flows-Custome-9cff6-aster-sanity-regression-web-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Custome-9cff6-aster-sanity-regression-web-chromium-retry2/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Valid customer login @master @sanity @regression @web" classname="web/customer-flows.spec.ts" time="0.024">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/web-customer-flows-Valid-c-c2624-aster-sanity-regression-web-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Valid-c-c2624-aster-sanity-regression-web-chromium-retry1/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Valid-c-c2624-aster-sanity-regression-web-chromium-retry1/trace.zip]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Valid-c-c2624-aster-sanity-regression-web-chromium-retry2/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /ms-playwright/chromium-1255/chrome-linux64/chrome" type="Error">
+<![CDATA[  [chromium] › web/customer-flows.spec.ts:42:1 › Valid customer login @master @sanity @regression @web 
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Valid-c-c2624-aster-sanity-regression-web-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Valid-c-c2624-aster-sanity-regression-web-chromium-retry1/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/web-customer-flows-Valid-c-c2624-aster-sanity-regression-web-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/web-customer-flows-Valid-c-c2624-aster-sanity-regression-web-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Valid-c-c2624-aster-sanity-regression-web-chromium-retry2/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Invalid customer login @master @regression @web" classname="web/customer-flows.spec.ts" time="0.026">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/web-customer-flows-Invalid-fb668-login-master-regression-web-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Invalid-fb668-login-master-regression-web-chromium-retry1/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Invalid-fb668-login-master-regression-web-chromium-retry1/trace.zip]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Invalid-fb668-login-master-regression-web-chromium-retry2/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /ms-playwright/chromium-1255/chrome-linux64/chrome" type="Error">
+<![CDATA[  [chromium] › web/customer-flows.spec.ts:62:1 › Invalid customer login @master @regression @web ───
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Invalid-fb668-login-master-regression-web-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Invalid-fb668-login-master-regression-web-chromium-retry1/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/web-customer-flows-Invalid-fb668-login-master-regression-web-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/web-customer-flows-Invalid-fb668-login-master-regression-web-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Invalid-fb668-login-master-regression-web-chromium-retry2/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Customer logout @master @sanity @regression @web" classname="web/customer-flows.spec.ts" time="0.026">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/web-customer-flows-Custome-3b066-aster-sanity-regression-web-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Custome-3b066-aster-sanity-regression-web-chromium-retry1/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Custome-3b066-aster-sanity-regression-web-chromium-retry1/trace.zip]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Custome-3b066-aster-sanity-regression-web-chromium-retry2/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /ms-playwright/chromium-1255/chrome-linux64/chrome" type="Error">
+<![CDATA[  [chromium] › web/customer-flows.spec.ts:84:1 › Customer logout @master @sanity @regression @web ──
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Custome-3b066-aster-sanity-regression-web-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Custome-3b066-aster-sanity-regression-web-chromium-retry1/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/web-customer-flows-Custome-3b066-aster-sanity-regression-web-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/web-customer-flows-Custome-3b066-aster-sanity-regression-web-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Custome-3b066-aster-sanity-regression-web-chromium-retry2/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Product search @master @sanity @regression @web" classname="web/customer-flows.spec.ts" time="0.025">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/web-customer-flows-Product-933a3-aster-sanity-regression-web-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Product-933a3-aster-sanity-regression-web-chromium-retry1/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Product-933a3-aster-sanity-regression-web-chromium-retry1/trace.zip]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Product-933a3-aster-sanity-regression-web-chromium-retry2/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /ms-playwright/chromium-1255/chrome-linux64/chrome" type="Error">
+<![CDATA[  [chromium] › web/customer-flows.spec.ts:112:1 › Product search @master @sanity @regression @web ──
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Product-933a3-aster-sanity-regression-web-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Product-933a3-aster-sanity-regression-web-chromium-retry1/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/web-customer-flows-Product-933a3-aster-sanity-regression-web-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/web-customer-flows-Product-933a3-aster-sanity-regression-web-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Product-933a3-aster-sanity-regression-web-chromium-retry2/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Add product to cart @master @sanity @regression @web" classname="web/customer-flows.spec.ts" time="0.03">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/web-customer-flows-Add-pro-80425-aster-sanity-regression-web-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Add-pro-80425-aster-sanity-regression-web-chromium-retry1/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Add-pro-80425-aster-sanity-regression-web-chromium-retry1/trace.zip]]
+
+[[ATTACHMENT|../test-results/web-customer-flows-Add-pro-80425-aster-sanity-regression-web-chromium-retry2/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /ms-playwright/chromium-1255/chrome-linux64/chrome" type="Error">
+<![CDATA[  [chromium] › web/customer-flows.spec.ts:130:1 › Add product to cart @master @sanity @regression @web 
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Add-pro-80425-aster-sanity-regression-web-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Add-pro-80425-aster-sanity-regression-web-chromium-retry1/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/web-customer-flows-Add-pro-80425-aster-sanity-regression-web-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/web-customer-flows-Add-pro-80425-aster-sanity-regression-web-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-customer-flows-Add-pro-80425-aster-sanity-regression-web-chromium-retry2/error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="web/login-data-driven.spec.ts" timestamp="2026-12-09T12:38:25.837Z" hostname="chromium" tests="5" failures="0" skipped="0" time="0.143" errors="5">
+<testcase name="Valid login (data row 1) @master @datadriven @web" classname="web/login-data-driven.spec.ts" time="0.021">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/web-login-data-driven-Vali-24add-row-1-master-datadriven-web-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Vali-24add-row-1-master-datadriven-web-chromium-retry1/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Vali-24add-row-1-master-datadriven-web-chromium-retry1/trace.zip]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Vali-24add-row-1-master-datadriven-web-chromium-retry2/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /ms-playwright/chromium-1255/chrome-linux64/chrome" type="Error">
+<![CDATA[  [chromium] › web/login-data-driven.spec.ts:23:5 › Valid login (data row 1) @master @datadriven @web 
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Vali-24add-row-1-master-datadriven-web-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Vali-24add-row-1-master-datadriven-web-chromium-retry1/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/web-login-data-driven-Vali-24add-row-1-master-datadriven-web-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/web-login-data-driven-Vali-24add-row-1-master-datadriven-web-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Vali-24add-row-1-master-datadriven-web-chromium-retry2/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Invalid login (data row 2) @master @datadriven @web" classname="web/login-data-driven.spec.ts" time="0.017">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-f8c9f-row-2-master-datadriven-web-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-f8c9f-row-2-master-datadriven-web-chromium-retry1/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-f8c9f-row-2-master-datadriven-web-chromium-retry1/trace.zip]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-f8c9f-row-2-master-datadriven-web-chromium-retry2/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /ms-playwright/chromium-1255/chrome-linux64/chrome" type="Error">
+<![CDATA[  [chromium] › web/login-data-driven.spec.ts:23:5 › Invalid login (data row 2) @master @datadriven @web 
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Inva-f8c9f-row-2-master-datadriven-web-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Inva-f8c9f-row-2-master-datadriven-web-chromium-retry1/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/web-login-data-driven-Inva-f8c9f-row-2-master-datadriven-web-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/web-login-data-driven-Inva-f8c9f-row-2-master-datadriven-web-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Inva-f8c9f-row-2-master-datadriven-web-chromium-retry2/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Invalid login (data row 3) @master @datadriven @web" classname="web/login-data-driven.spec.ts" time="0.02">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-b760e-row-3-master-datadriven-web-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-b760e-row-3-master-datadriven-web-chromium-retry1/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-b760e-row-3-master-datadriven-web-chromium-retry1/trace.zip]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-b760e-row-3-master-datadriven-web-chromium-retry2/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /ms-playwright/chromium-1255/chrome-linux64/chrome" type="Error">
+<![CDATA[  [chromium] › web/login-data-driven.spec.ts:23:5 › Invalid login (data row 3) @master @datadriven @web 
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Inva-b760e-row-3-master-datadriven-web-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Inva-b760e-row-3-master-datadriven-web-chromium-retry1/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/web-login-data-driven-Inva-b760e-row-3-master-datadriven-web-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/web-login-data-driven-Inva-b760e-row-3-master-datadriven-web-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Inva-b760e-row-3-master-datadriven-web-chromium-retry2/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Invalid login (data row 4) @master @datadriven @web" classname="web/login-data-driven.spec.ts" time="0.054">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-1fd12-row-4-master-datadriven-web-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-1fd12-row-4-master-datadriven-web-chromium-retry1/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-1fd12-row-4-master-datadriven-web-chromium-retry1/trace.zip]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-1fd12-row-4-master-datadriven-web-chromium-retry2/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /ms-playwright/chromium-1255/chrome-linux64/chrome" type="Error">
+<![CDATA[  [chromium] › web/login-data-driven.spec.ts:23:5 › Invalid login (data row 4) @master @datadriven @web 
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Inva-1fd12-row-4-master-datadriven-web-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Inva-1fd12-row-4-master-datadriven-web-chromium-retry1/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/web-login-data-driven-Inva-1fd12-row-4-master-datadriven-web-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/web-login-data-driven-Inva-1fd12-row-4-master-datadriven-web-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Inva-1fd12-row-4-master-datadriven-web-chromium-retry2/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Invalid login (data row 5) @master @datadriven @web" classname="web/login-data-driven.spec.ts" time="0.031">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-0c295-row-5-master-datadriven-web-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-0c295-row-5-master-datadriven-web-chromium-retry1/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-0c295-row-5-master-datadriven-web-chromium-retry1/trace.zip]]
+
+[[ATTACHMENT|../test-results/web-login-data-driven-Inva-0c295-row-5-master-datadriven-web-chromium-retry2/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /ms-playwright/chromium-1255/chrome-linux64/chrome" type="Error">
+<![CDATA[  [chromium] › web/login-data-driven.spec.ts:23:5 › Invalid login (data row 5) @master @datadriven @web 
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Inva-0c295-row-5-master-datadriven-web-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Inva-0c295-row-5-master-datadriven-web-chromium-retry1/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/web-login-data-driven-Inva-0c295-row-5-master-datadriven-web-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/web-login-data-driven-Inva-0c295-row-5-master-datadriven-web-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-login-data-driven-Inva-0c295-row-5-master-datadriven-web-chromium-retry2/error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="web/shoppingJourney.spec.ts" timestamp="2026-12-09T12:38:25.837Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.027" errors="1">
+<testcase name="Complete customer shopping journey @master @sanity @regression @end-to-end @web" classname="web/shoppingJourney.spec.ts" time="0.027">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/web-shoppingJourney-Comple-6465e-y-regression-end-to-end-web-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-shoppingJourney-Comple-6465e-y-regression-end-to-end-web-chromium-retry1/error-context.md]]
+
+[[ATTACHMENT|../test-results/web-shoppingJourney-Comple-6465e-y-regression-end-to-end-web-chromium-retry1/trace.zip]]
+
+[[ATTACHMENT|../test-results/web-shoppingJourney-Comple-6465e-y-regression-end-to-end-web-chromium-retry2/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /ms-playwright/chromium-1255/chrome-linux64/chrome" type="Error">
+<![CDATA[  [chromium] › web/shoppingJourney.spec.ts:25:1 › Complete customer shopping journey @master @sanity @regression @end-to-end @web 
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-shoppingJourney-Comple-6465e-y-regression-end-to-end-web-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-shoppingJourney-Comple-6465e-y-regression-end-to-end-web-chromium-retry1/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/web-shoppingJourney-Comple-6465e-y-regression-end-to-end-web-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/web-shoppingJourney-Comple-6465e-y-regression-end-to-end-web-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1255/chrome-linux64/chrome
+    ╔════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just updated to 1.65.1.      ║
+    ║ Please update docker image as well.                    ║
+    ║ -  current: mcr.microsoft.com/playwright:v1.62.0-noble ║
+    ║ - required: mcr.microsoft.com/playwright:v1.65.1-noble ║
+    ║                                                        ║
+    ║ <3 Playwright Team                                     ║
+    ╚════════════════════════════════════════════════════════╝
+
+    Error Context: ../test-results/web-shoppingJourney-Comple-6465e-y-regression-end-to-end-web-chromium-retry2/error-context.md
+]]>
+</error>
 </testcase>
 </testsuite>
 </testsuites>
